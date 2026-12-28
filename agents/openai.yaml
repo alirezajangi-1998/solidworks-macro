@@ -1,8 +1,8 @@
 interface:
   display_name: SolidWorks Macro
   short_description: SolidWorks VBA design, analysis and automation
-  default_prompt: Use $solidworks-macro to generate reliable concise VBA for SolidWorks
-    parametric design, drawings, automation or engineering simulation.
+  default_prompt: Use $solidworks-macro to produce one compact importable BAS file
+    with editable SolidWorks geometry, or inline VBA only when requested.
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:
