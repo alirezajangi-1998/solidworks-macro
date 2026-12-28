@@ -1,7 +1,7 @@
 # SolidWorks Macro
 
 **Author:** [alirezajangi-1998](https://github.com/alirezajangi-1998)  
-**Version:** 1.1
+**Version:** 1.2
 
 An agent skill for generating and debugging concise, editable, parametric SOLIDWORKS VBA and SWBasic macros. It prioritizes native feature history, driving dimensions, geometric constraints, verified API signatures and rebuild checks.
 
@@ -12,7 +12,13 @@ An agent skill for generating and debugging concise, editable, parametric SOLIDW
 - Simulation (FEA), Flow Simulation (CFD) and Motion Analysis where supported by the installed, licensed API
 - Manufacturing outputs, batch automation, export and VBA debugging
 
-## What's new in v1.1
+## What's new in v1.2
+
+- Generate a native editable SLDPRT and separate STEP export per distinct physical part by default; STL only when explicitly requested.
+- Generate a native SLDASM for multi-part designs with real functional mates, verified references and intended degrees of freedom.
+- The compact BAS generates these CAD files when run in SOLIDWORKS; they are not claimed to exist or be validated before execution.
+
+## v1.1 efficiency improvements
 
 - Default output: one importable `.bas` file. Inline VBA or SWB only when explicitly requested.
 - Batch related parts using shared helpers and parameter-driven builders rather than duplicated standalone macros.
